@@ -1,4 +1,4 @@
-# Side Bar
+## Side Bar
 
 * [Home](https://github.com/Panthutk/Community-Space-DB/wiki)
 * Database Schema
