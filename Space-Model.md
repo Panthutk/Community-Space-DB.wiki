@@ -23,6 +23,6 @@ __Primary Key : id__ *(Unique identifier auto generate by Django)*
 - Satisfies 3NF: All non-key attributes depend only on the key and not on other non-key attributes.
 
 ## 9. Sample Rows
-| id  | Venue | name |   space_width | space_height | booking_step_minute | minimum_booking_minute | price_per_hour | cleaning_fee | is_published | amenities_enabled | description | created_at | updated_at |
-| ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|:-----:| :--------:|:-------:|:-------:|:------:|:-------:|:------:|
-| 1 | 2 | A1 | 5.00 | 5.00 | 30 | 10 | 200.0 | 20.0 | True | True | Near Toilet room | 2025-12-12 07:47:12 | 2025-12-12 07:50:23 |
+| id  | Venue | name |   space_width | space_height | price_per_day | cleaning_fee | is_published | amenities_enabled | description | created_at | updated_at |
+| ----|:-----:|:-----------:|:-----------:|:-----------:|:-----:| :--------:|:-------:|:-------:|:------:|:-------:|:------:|
+| 1 | 2 | A1 | 5.00 | 5.00 | 200.0 | 20.0 | True | True | Near Toilet room | 2025-12-12 07:47:12 | 2025-12-12 07:50:23 |
