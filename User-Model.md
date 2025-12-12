@@ -28,7 +28,7 @@ __Candidate Keys:__
 | name          | varchar(255) | No | <p> User-provided display name (first name or nickname). <p/> |  Jim     |
 | email         | email    | No | <p> Unique contact email used as an alternate identifier. <p/> |   JimReal@gmail.com    |
 | phone         | varchar(25)  | No | <p> Unique phone number stored in normalized E.164 format. <p/> | +39812389678 |
-| password_hash | varchar(255) | No | <p> Hash of the user’s authentication password. <p/> |  pbkdf2_sha256$1000000$qnQm28rkp8Z06T9Qm2lM0G$erHdfB0aScXLaXqdxxj1Mm4q83Acu06+7UzxGsq+NtQ=    |
+| password_hash | varchar(255) | No | <p> Hash of the user’s authentication password. <p/> |    <p> pbkdf2_sha256$1000000$qnQ<br> m28rkp8Z06T9Qm2lM0G$erHdfB<br> 0aScXLaXqdxxj1Mm4q83Acu06+7UzxGsq+NtQ=  <p/>    |
 | is_host       | boolean      | No | <p> Flag indicating whether the user is permitted to create venues. <p/> |  False     |
 | created_at    | timestamp    | No | <p> Record creation timestamp. <p/> |  2025-01-10 09:30:12    |
 | updated_at    | timestamp    | No | <p> Timestamp of last modification. <p/> |   2025-01-10 10:03:55   |
