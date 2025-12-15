@@ -45,9 +45,9 @@ __Candidate Keys:__
 - Every user can rent the Spaces and host the Venues.
 
 ## 7. Functional Dependencies
-- **id →** name, email, phone, password_hash
-- **email →** id, name, phone, password_hash
-- **phone →** id, name, email, password_hash
+- **id →** name, email, phone, password_hash, created_at, updated_at
+- **email →** id, name, phone, password_hash, created_at, updated_at
+- **phone →** id, name, email, password_hash, created_at, updated_at
 
 ## 8. Normalization Notes
 - Satisfies 1NF: All columns contain atomic value with same type and unique name.
