@@ -56,5 +56,6 @@ __Candidate Keys:__
 - Satisfies 3NF: All non-key attributes depend only on the key and not on other non-key attributes.
 
 ## 9. Sample Rows
-| id  | name |   email     |   phone | password_hash | created_at |updated_at |
-| :----:|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|
+| id  | name |   owner     |   venue_type | address | city | province | country  | description | created_at | updated_at |
+| ----|:-----:|:-----------:|:-----------:| :-----------:|:-----------:|:-----------:|:-----:| :-------:|:-------:|:------:|
+| 1|Building 10 - Faculty of Engineering Kasetsart University|5|GRID| 50 Ngamwongwan Road, Lat Yao|Chatuchak| Bangkok | Thailand  | | 2025-11-12 10:11:12 | 2025-11-12 10:11:12 |
