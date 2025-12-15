@@ -28,7 +28,6 @@ __Candidate Keys:__
 | city          | varchar(255) | No | <p> <p/> |      |
 | province      | varchar(255) | No | <p> <p/> |    |
 | country       | varchar(255) | No | <p>  <p/> |        |
-| google_map_link | URL    | Yes | <p> <p/> |     |
 | description   | text | Yes | <p> <p/> |      |
 | created_at    | timestamp  | No | <p> Record creation timestamp. <p/> |  2025-01-10 09:30:12    |
 | updated_at    | timestamp  | No | <p> Timestamp of last modification. <p/> |   2025-01-10 10:03:55 |
