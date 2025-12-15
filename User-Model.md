@@ -43,7 +43,6 @@ __Candidate Keys:__
 #### Business Logic Constraints: 
 - "phone" attribute must follow E.164 formatting before being stored.
 - Every user can rent the Spaces and host the Venues.
-- Users can't manage other user Venue.
 
 ## 7. Functional Dependencies
 - **id →** name, email, phone, password_hash
