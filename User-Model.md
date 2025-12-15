@@ -38,7 +38,7 @@ __Candidate Keys:__
 - **NOT NULL :** id, name, email, phone, password_hash, created_at, updated_at
 - **Check Constraint :**
     - "phone" attribute must be between 10 and 16 characters (depending on country code).
-    - "updated_at" must be greater or equal to "created_at".
+    - Normal User can't query to get Any User password_hash.
 
 #### Business Logic Constraints: 
 - "phone" attribute must follow E.164 formatting before being stored.
